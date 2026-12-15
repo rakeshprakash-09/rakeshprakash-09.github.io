@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakesh Prakash - Profile</title>
+<meta name="description" content="Rakesh Prakash: telecom revenue assurance delivery at Mobileum, Bengaluru. Builds AI agents and apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  calm, exact, personal work page for hiring managers and clients
+   IDEA   a precision instrument: a calibrated scale that measures a career, like the meters revenue assurance uses to find leakage
+   PICTURE one long horizontal scale 2007 to now, certifications as calibration marks, an orange pointer at "now: AI agents"
+   COLOUR aluminium ground, black ink, white panels, one orange pointer; night is graphite
+   TYPE   Geist for everything, weight contrast does the work
+   LAYOUT readout (name + intro) above, scale across the full width, actions below; phone stacks name, scale, actions */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#000,#e9eaec);--soft:light-dark(#4a4d52,#a4a8ae);--panel:light-dark(#fff,#1d1f22);--rule:light-dark(#c9cbcf,#33363a);--or:#ff4f00;--orink:light-dark(#b53500,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:600;max-width:22ch}
+h3{font-size:20px;font-weight:600;line-height:1.2}
+p{margin:0}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:4px}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding:0 max(5vw,16px)}
+nav .me{font-weight:600;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+nav ul{display:flex;flex-wrap:wrap;gap:0 10px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--soft);display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+nav ul a:hover{color:var(--ink)}
+
+.hero{padding-bottom:28px}
+.readout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.hero h1{font-size:clamp(48px,8vw,104px);font-weight:600;letter-spacing:-.045em;line-height:.95}
+.role{font-size:19px;font-weight:500;margin-top:18px}
+.intro{color:var(--soft);font-size:17px;max-width:46ch}
+.intro strong{color:var(--ink);font-weight:500}
+.scale{position:relative;height:250px;margin-top:clamp(28px,4vw,48px);background:var(--panel);border-radius:6px;border:1px solid var(--rule)}
+.scale svg{position:absolute;inset:0;width:100%;height:100%}
+.scale text{font:500 14px Geist,system-ui,sans-serif;fill:var(--ink)}
+.scale .yr{fill:var(--soft);font-weight:400}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:20px;align-items:center}
+.cap p{color:var(--soft);font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--ink);text-decoration:none;font-weight:500;background:transparent;color:var(--ink);font-size:15px;cursor:pointer}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--or)}
+
+.work{background:var(--panel);border-block:1px solid var(--rule)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:32px 64px;align-items:start}
+.lead{font-size:17px;color:var(--soft);margin-top:20px;max-width:52ch}
+.lead strong{color:var(--ink);font-weight:500}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.flow li{position:relative;padding:22px 18px 22px 0;border-top:2px solid var(--ink)}
+.flow li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--panel);border:2px solid var(--ink)}
+.flow b{display:block;font-weight:600;margin:6px 0 4px}
+.flow span{color:var(--soft);font-size:15px}
+.flow .mentor{grid-column:1/-1;margin-top:8px;padding:16px 18px;border:0;border-radius:6px;background:var(--bg);display:flex;gap:4px 14px;align-items:baseline;flex-wrap:wrap}
+.flow .mentor::before{display:none}
+.flow .mentor b{margin:0}
+.mentor b{font-weight:600}
+.mentor span{color:var(--soft)}
+.feature{margin-top:clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:24px 64px;padding-top:32px;border-top:1px solid var(--rule)}
+.feature ul{margin:0;padding:0;list-style:none;display:grid;align-content:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
+.feature li{padding-left:20px;position:relative}
+.feature li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--or);border-radius:2px}
+.impact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:22px;border-radius:6px;background:var(--bg);overflow:hidden}
+.impact div{padding:14px 18px;display:grid;gap:2px}
+.impact.one{grid-template-columns:minmax(0,1fr);align-self:start}
+.impact div+div{border-left:3px solid var(--or)}
+.impact small{font-size:13px;color:var(--soft)}
+.impact s{font-size:clamp(20px,2vw,24px);font-weight:500;color:var(--soft);text-decoration-thickness:1.5px}
+.impact b{font-size:clamp(20px,2vw,24px);font-weight:600;color:var(--orink)}
+.tag{display:inline-block;font-size:13px;font-weight:500;padding:3px 9px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+
+.proj .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 40px}
+.proj .top p{color:var(--soft);max-width:44ch;font-size:17px}
+.list{list-style:none;margin:32px 0 0;padding:0}
+.row{display:grid;grid-template-columns:150px minmax(0,1.1fr) minmax(0,1fr);gap:8px 32px;padding:22px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.row:first-child{border-top:1px solid var(--ink)}
+.st{display:flex;align-items:center;gap:8px;font-weight:500;font-size:15px;white-space:nowrap}
+.st i{width:10px;height:10px;border-radius:50%;border:2px solid var(--ink);flex:none}
+.st[data-s="In use"] i{background:var(--or);border-color:var(--or)}
+.st[data-s=Testing] i{background:var(--ink)}
+.st[data-s=Building] i{background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
+.repo{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:6px;font-weight:500;font-size:15px;text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:4px}
+.repo:hover{color:var(--orink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.row h3 a{text-decoration-color:var(--or);text-underline-offset:4px}
+.row .d{color:var(--soft);margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:3px 9px;border-radius:4px;background:var(--panel);border:1px solid var(--rule);white-space:nowrap}
+.empty{padding:24px 0;color:var(--soft)}
+
+.kit{background:var(--panel);border-block:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 40px;margin-top:36px}
+.cols h3{font-size:17px;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.cols ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--soft)}
+.certs{margin-top:44px;overflow-x:auto}
+.certs table{border-collapse:collapse;width:100%;min-width:0}
+.certs th,.certs td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.certs th{font-weight:500;color:var(--soft)}
+.certs td:last-child,.certs th:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.contact{background:var(--ink);color:var(--bg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 48px;align-items:end}
+.contact p{opacity:.75;margin-top:16px;max-width:48ch;font-size:17px}
+.contact .btn{border-color:var(--bg);color:var(--bg)}
+.contact .btn.main{background:var(--or);border-color:var(--or);color:#000}
+.contact small{grid-column:1/-1;font-size:15px}.contact small a{display:inline-flex;align-items:center;min-height:44px}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+@media(max-width:900px){
+.readout,.split,.feature{grid-template-columns:minmax(0,1fr)}
+.cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+.row{grid-template-columns:120px minmax(0,1fr)}
+.row .chips{grid-column:2}
+}
+@media(max-width:600px){
+.flow{grid-template-columns:minmax(0,1fr)}
+.flow li{border-top:0;border-left:2px solid var(--ink);padding:0 0 22px 22px}
+.flow .mentor{border:0;padding:16px 18px}
+.flow li::before{top:0;left:-7px}
+.flow b{margin-top:-4px}
+.feature ul{grid-template-columns:minmax(0,1fr)}
+.row{grid-template-columns:minmax(0,1fr)}
+.row .chips{grid-column:auto}
+.cols{grid-template-columns:minmax(0,1fr)}
+.contact .wrap{grid-template-columns:minmax(0,1fr)}
+.scale{height:190px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scale .ptr{animation:none!important}}
+@keyframes drop{from{transform:translateY(-14px);opacity:0}to{transform:none;opacity:1}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Rakesh Prakash</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#toolkit">Toolkit</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="readout">
+      <div>
+        <h1>Rakesh Prakash</h1>
+        <p class="role">Senior Technical Manager – Delivery at Mobileum, Bengaluru</p>
+      </div>
+      <p class="intro">I deliver <strong>revenue assurance</strong> solutions for telecom operators. I turn customer needs into solution designs, keep build and test on track, and mentor engineers. I also build tools that make delivery and analysis work faster. Outside work, I build <strong>AI agents and apps</strong>.</p>
+    </div>
+    <div class="scale" role="img" aria-label="Career scale from 2007 to 2026: nearly 20 years in telecom and fintech delivery. Certifications: ISEB Software Testing 2007, PSM I 2017, AWS Solution Architect Associate 2019, Azure Architect Technologies 2020, CSPO 2024, Certified GenAI Architect 2025. Now focused on AI agents.">
+      <svg id="scale" aria-hidden="true"></svg>
+    </div>
+    <div class="cap">
+      <p>Nearly 20 years in telecom and fintech. Each mark is a certification, listed in full under Toolkit.</p>
+      <div class="acts">
+        <a class="btn main" href="#projects">See my projects</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band work" id="work">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2>I make sure what we build is what the operator needs</h2>
+        <p class="lead">At Mobileum I am part of the delivery team for the <strong>RAID revenue assurance platform</strong>. Operators use it to find revenue that leaks between network, mediation and billing. I sit between the customer and the development team, from the first requirement to go-live.</p>
+      </div>
+      <ol class="flow" aria-label="How I deliver a project">
+        <li><b>Requirements</b><span>Discuss new projects and change requests. Separate needs from wants.</span></li>
+        <li><b>Priorities</b><span>Agree the order of deliverables with the customer.</span></li>
+        <li><b>Solution design</b><span>Write the solution design document.</span></li>
+        <li><b>Build liaison</b><span>Connect the developers and the customer during build.</span></li>
+        <li><b>Test and quality</b><span>Make sure test coverage is complete before go-live.</span></li>
+        <li><b>Weekly status</b><span>Give every stakeholder a clear weekly update.</span></li>
+        <li class="mentor"><b>Mentoring, all the way through</b><span>I coach implementation engineers on customer communication and solutioning.</span></li>
+      </ol>
+    </div>
+    <div class="feature">
+      <div>
+        <span class="tag">In build at work, 2026</span>
+        <h3 style="margin-top:14px;font-size:clamp(24px,2.6vw,32px)">Revenue Assurance AI: finds and explains mismatched records</h3>
+        <p class="lead" style="margin-top:14px">A web app for revenue assurance analysis. It reconciles usage and subscriber data between systems, validates prepaid balances, and shows why records do not match. I designed and built it end to end. Solution architects on my team already use it for their analysis.</p>
+        <div class="impact" role="group" aria-label="Analysis time">
+          <div><small>Analysis time before</small><s>Multiple days</s></div>
+          <div><small>With the app</small><b>A few hours</b></div>
+        </div>
+        <div class="chips" style="margin-top:18px"><span>Python</span><span>FastAPI</span><span>ClickHouse</span><span>pandas</span><span>SciPy</span><span>statsmodels</span><span>scikit-learn</span><span>Avro</span></div>
+      </div>
+      <ul>
+        <li>Usage reconciliation: compares hourly totals first, then single records only where totals differ. Designed for 50 million records per source.</li>
+        <li>Subscriber reconciliation: compares subscriber and platform data on keys that the analyst selects.</li>
+        <li>Prepaid balance validation: recalculates closing balances for each subscriber and balance type.</li>
+        <li>Recovers near-matches when number formats differ, and marks each match as strong or weak.</li>
+        <li>Explains unmatched records with rule mining: it finds field values that occur too often in the mismatches, with statistical tests.</li>
+        <li>Runs each job in its own isolated database, on-premises, with no cloud dependency.</li>
+      </ul>
+    </div>
+    <div class="feature">
+      <div>
+        <span class="tag">Built at work</span>
+        <h3 style="margin-top:14px;font-size:clamp(24px,2.6vw,32px)">SDD Automation Tool: solution design documents, faster</h3>
+        <p class="lead" style="margin-top:14px">A desktop tool that fills Word solution design documents from structured input. Before, architects copied text, images and tables into a template by hand each time project details changed. I built it, and one engine serves six kinds of design document.</p>
+        <div class="chips" style="margin-top:18px"><span>Python</span><span>python-docx</span><span>openpyxl</span><span>pandas</span><span>PyQt6</span></div>
+      </div>
+      <div>
+        <div class="impact one" role="group" aria-label="Time saved">
+          <div><small>Time saved for each document</small><b>8 to 10 hours</b></div>
+        </div>
+        <ul style="margin-top:20px">
+          <li>Fills text, tables, headers, footers and images in a Word template from an Excel sheet.</li>
+          <li>Builds native Word tables and nested bullet lists.</li>
+          <li>Removes the sections of modules that a project does not use.</li>
+          <li>Keeps the template's fonts and styles. Stops with an error instead of making a partial document.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band proj" id="projects">
+  <div class="wrap">
+    <div class="top">
+      <h2>Outside work, I learn by shipping</h2>
+      <p id="sum">Apps and home-server tools I build in my own time, with AI at the centre.</p>
+    </div>
+    <ul class="list" id="list"></ul>
+  </div>
+</section>
+
+<section class="band kit" id="toolkit">
+  <div class="wrap">
+    <h2>What I bring to a team</h2>
+    <div class="cols">
+      <div><h3>Delivery</h3><ul><li>Requirements and change requests</li><li>Solution design documents</li><li>Scrum (PSM I, CSPO certified)</li><li>Test strategy and coverage</li><li>Stakeholder reporting</li><li>Mentoring engineers</li></ul></div>
+      <div><h3>Telecom domain</h3><ul><li>Revenue assurance</li><li>RAID platform</li><li>CDR reconciliation at scale</li><li>Revenue leakage investigation</li><li>Fintech delivery</li></ul></div>
+      <div><h3>AI and agents</h3><ul><li>Claude Code, GitHub Copilot</li><li>Hermes Agent, OpenCode</li><li>RAG and knowledge graphs</li><li>MCP and multi-agent design</li><li>LangGraph, AutoGen</li></ul></div>
+      <div><h3>Cloud and build</h3><ul><li>AWS, Azure</li><li>Debian Linux servers</li><li>Python, FastAPI</li><li>ClickHouse, pandas, scikit-learn</li><li>SQLite, WebSockets</li><li>Android apps</li></ul></div>
+    </div>
+    <div class="certs">
+      <table>
+        <thead><tr><th>Certification</th><th>Year</th></tr></thead>
+        <tbody id="certs"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Curious about what I build? Let's talk.</h2>
+      <p>If one of my apps caught your eye, or you want to talk about AI agents, GenAI architecture or how AI can help telecom and fintech, send me a message. I like to compare notes with people who build with AI.</p>
+    </div>
+    <div class="acts">
+      <a class="btn main" href="mailto:rakesh.prakash@outlook.com" id="mail">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/rakesh-prakash/" id="li" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/rakeshprakash-09" id="gh" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <small>Email: <a href="mailto:rakesh.prakash@outlook.com">rakesh.prakash@outlook.com</a></small>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Rakesh Prakash, Bengaluru, India</span>
+    <span>Away from the screen, I build with LEGO.</span>
+  </div>
+</footer>
+
+<script>
+{
+const certs=[
+  {y:2007,f:'ISEB Software Testing',s:'ISEB',l:1},
+  {y:2017,f:'Professional Scrum Master I (PSM I)',s:'PSM I',l:1},
+  {y:2019,f:'AWS Solution Architect – Associate',s:'AWS',l:2},
+  {y:2020,f:'Azure Architect Technologies',s:'Azure',l:1},
+  {y:2024,f:'Certified Scrum Product Owner (CSPO)',s:'CSPO',l:1},
+  {y:2025,f:'Certified GenAI Architect',s:'GenAI',l:2}
+];
+const mid={2007:'ISEB Testing',2017:'PSM I',2019:'AWS Architect',2020:'Azure Architect',2024:'CSPO',2025:'GenAI Architect'};
+
+const projects=[
+  {n:'Thoughts',s:'Exploring',d:'A GenAI journaling app. It uses LLMs and a knowledge graph to recall context from past entries. Tested with 6 real users and improved from measured usage.',t:['LLMs','Knowledge graph','User research']},
+  {n:'Paisa',s:'In use',u:'https://github.com/rakeshprakash-09/paisa',d:'A fully offline Android money tracker. It reads bank SMS, logs each spend and income, and sorts them into categories. It learns from the categories you choose, and asks you with a one-tap notification at the time of payment. Monthly limits per account warn you before you overspend. No network permission, no account, no cloud.',t:['Kotlin','SQLite','On-device learning','Privacy by design']},
+  {n:'Vaarta',s:'Testing',u:'https://github.com/rakeshprakash-09/vaarta-mobile',d:'An Android app that records a meeting and transcribes it live, in Hindi, English or mixed Hinglish. After the meeting it writes a summary with action items and open points, and tracks those items across linked meetings. You pick Gemini or Sarvam AI for each task. API keys are encrypted on the phone, and the summary step has guards against prompt injection. Release 4.0 is ready for first testers.',t:['Kotlin','Jetpack Compose','Live speech-to-text','Gemini','Sarvam AI']},
+  {n:'Hearth',s:'In use',u:'https://github.com/rakeshprakash-09/hearth',d:'Private chat and file sharing for every device on my home network, in daily use. A device opens the link and appears in the chat list. Chats stay private per device, with a file-size limit and a retention period. Open source.',t:['FastAPI','SQLite','WebSockets']},
+  {n:'Second Brain',s:'In use',u:'https://github.com/rakeshprakash-09/second_brain',d:'One shared long-term memory for my AI agents, Claude Code and Hermes. Notes are plain dated markdown files, with no database or vector store, and ripgrep is the search. Each note has one owner agent, so the laptop and my home server sync without conflicts. A hook adds the best-matching notes to each prompt, and finished sessions become short digests. Open source, in daily use on two machines.',t:['Python','Claude Code','Hermes Agent','ripgrep','rsync over SSH']}
+];
+const order=['In use','Testing','Building','Exploring'];
+
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const cb=document.getElementById('certs');
+cb.innerHTML=certs.map(c=>`<tr><td>${esc(c.f)}</td><td>${c.y}</td></tr>`).join('');
+
+const svg=document.getElementById('scale');
+const meas=document.createElement('canvas').getContext('2d');
+const tw=t=>{meas.font='500 14px Geist, system-ui, sans-serif';return meas.measureText(t).width};
+const draw=()=>{
+  const W=svg.clientWidth,H=svg.clientHeight;
+  if(!W)return;
+  const m=W<520?18:28,y0=2006.4,y1=2027.4;
+  const x=y=>m+(y-y0)/(y1-y0)*(W-2*m);
+  const narrow=W<520,now=2026.9;
+  const base=Math.round(H*(narrow?0.42:0.56));
+  let o='';
+  for(let y=2007;y<=2026;y++){
+    const big=y%5===0||y===2007||y===2026;
+    o+=`<line x1="${x(y)}" x2="${x(y)}" y1="${base}" y2="${base-(big?14:7)}" stroke="var(--ink)" stroke-width="${big?1.5:1}"/>`;
+  }
+  o+=`<line x1="${x(2007)-8}" x2="${x(now)+6}" y1="${base}" y2="${base}" stroke="var(--ink)" stroke-width="2"/>`;
+  const yrs=narrow?[2007,2015,2026]:[2007,2010,2015,2020,2026];
+  yrs.forEach(y=>{o+=`<text class="yr" x="${x(y)}" y="${base+22}" text-anchor="${y===2007?'start':y===2026?'end':'middle'}" dx="${y===2007?-4:y===2026?4:0}">${y}</text>`});
+  const lanes=[[],[],[]];
+  if(narrow)certs.forEach(c=>{const X=x(c.y);o+=`<line x1="${X}" x2="${X}" y1="${base-34}" y2="${base-16}" stroke="var(--soft)" stroke-width="1"/><circle cx="${X}" cy="${base-34}" r="3.5" fill="var(--ink)"/>`});
+  if(!narrow)certs.forEach(c=>{
+    const X=x(c.y),label=narrow?c.s:mid[c.y],w=tw(label)+8;
+    const end=X+8+w>W-m;
+    const a=end?X-8-w:X-4,b=end?X+4:X+8+w;
+    let L=lanes.findIndex(l=>l.every(([p,q])=>b<p-6||a>q+6));
+    if(L<0)L=2;
+    lanes[L].push([a,b]);
+    const Y=base-40-L*32;
+    o+=`<line x1="${X}" x2="${X}" y1="${Y+6}" y2="${base-16}" stroke="var(--soft)" stroke-width="1"/>`;
+    o+=`<circle cx="${X}" cy="${Y+6}" r="3.5" fill="var(--ink)"/>`;
+    o+=`<text x="${X}" y="${Y}" dx="${end?-8:8}" text-anchor="${end?'end':'start'}">${esc(label)}</text>`;
+  });
+  const bY=base+36,bH=28;
+  o+=`<rect x="${x(2007)}" y="${bY}" width="${x(now)-x(2007)}" height="${bH}" rx="3" fill="var(--ink)"/>`;
+  o+=`<rect x="${x(2024.6)}" y="${bY}" width="${x(now)-x(2024.6)}" height="${bH}" rx="3" fill="var(--or)"/>`;
+  o+=`<text x="${x(2007)+10}" y="${bY+19}" style="fill:var(--bg)">${narrow?'Telecom and fintech':'Telecom and fintech delivery, revenue assurance'}</text>`;
+  o+=`<text x="${x(now)}" y="${bY+bH+20}" text-anchor="end" style="fill:var(--orink);font-weight:600">Now: AI agents</text>`;
+  const px=x(now)-1;
+  o+=`<g class="ptr" style="animation:drop .7s .2s both ease-out"><line x1="${px}" x2="${px}" y1="${base-28}" y2="${bY}" stroke="var(--or)" stroke-width="2.5"/><path d="M${px-8} ${base-38} h16 l-8 11z" fill="var(--or)"/></g>`;
+  svg.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);
+ro.observe(svg);
+if(document.fonts)document.fonts.ready.then(draw);
+
+const list=document.getElementById('list');
+list.innerHTML=projects.sort((a,b)=>order.indexOf(a.s)-order.indexOf(b.s)).map(p=>`<li class="row"><div class="st" data-s="${esc(p.s)}"><i></i>${esc(p.s)}</div><div><h3>${esc(p.n)}</h3><p class="d">${esc(p.d)}</p>${p.u?`<a class="repo" href="${esc(p.u)}" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code on GitHub<span class="sr"> for ${esc(p.n)}</span></a>`:''}</div><div class="chips">${p.t.map(t=>`<span>${esc(t)}</span>`).join('')}</div></li>`).join('');
+}
+</script>
+</body>
+</html>
